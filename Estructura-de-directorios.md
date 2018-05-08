@@ -1,14 +1,15 @@
-Asenzor posee la siguiente estructura de directorios
+Asenzor posee la siguiente estructura de directorios:
 
-* **apps/** En esta carpeta es donde se colocan los sitios web
+* **apps/**   En esta carpeta es donde se colocan los sitios web
 
-   + **default/** Sitio web de ejemplo 
+   + **default/**   Sitio web de ejemplo 
 
-*modulos/ En esta carpeta se encuentran todos los modulos a usar por el framework de manera global 
-  *Controlador.py Este el script desde el cual heredan todos los controladores
-  *Plugin.py De este archivo heredan todos los plugins instalados en Asenzor
+* **modulos/**  En esta carpeta se encuentran todos los modulos a usar por el framework de manera global 
+ 
+  + **Controlador.py** Este el script desde el cual heredan todos los controladores
+  + **Plugin.py** De este archivo heredan todos los plugins instalados en Asenzor
 
-*Core/ en esta carpeta se encuentran los controladores globales del sistema de los cuales los controladores de las apps van a heredar
+* **Core/** en esta carpeta se encuentran los controladores globales del sistema de los cuales los controladores de las apps van a heredar
   *error404.py Este es el lanzador principal de Asenzor, es decir todas las conexiones comienzan aqui
   *Controladores/
       *http/ En esta carpeta se almacena todos los controladores los cuales se usen a travez del protocolo http o https, es decir las urls
