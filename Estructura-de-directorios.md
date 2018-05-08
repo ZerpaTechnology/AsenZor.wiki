@@ -39,7 +39,7 @@ Asenzor posee la siguiente estructura de directorios:
          + **Usuarios.py** desde aquí el controlador admin hereda la creación,edición, eliminación de entradas de usuarios.
         + **Login.py** desde aquí el controlador admin hereda el inicio y cierre de sesión del administrador del sistema.
        + **default.py** desde aquí el controlador por defecto de la aplicacion carga la funcionalidad de navegacion de menus y servir el contendido del la pagina web (Es decir este seria el controlador principal para el manejo del usuario)
-       + **Blog** Desde aquí hereda el controlador Blog de la aplicación desde el cual se pueden visualizar las entradas de blog.
+       + **Blog.py** Desde aquí hereda el controlador Blog de la aplicación desde el cual se pueden visualizar las entradas de blog.
 
 * **modelos/** en esta carpeta se localizan los modelos globales usados en las apps.
 
