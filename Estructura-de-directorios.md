@@ -40,4 +40,6 @@ Asenzor posee la siguiente estructura de directorios:
 
 * **plugins/** en esta carpeta se ubican todos los plugins instalados en Asenzor con los cuales podrás extender y/o modularizar tu desarrollo
 
-* **Config/** en esta carpeta se ubican las configuraciones generales del framework tales como el nombre de las carpetas anteriormente descritas, la aplicación por defecto a ser mostrada, la versión del framework, etc
+* **Config/** en esta carpeta se ubican las configuraciones generales del framework tales como el nombre de las carpetas anteriormente descritas, la aplicación por defecto a ser mostrada, la versión del framework, etc.
+
+     + **config.py** Desde este script se toman todas las configuraciones del Asenzor
