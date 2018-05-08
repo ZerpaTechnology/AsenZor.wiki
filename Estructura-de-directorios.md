@@ -24,7 +24,11 @@ Asenzor posee la siguiente estructura de directorios:
 
          + **Entradas.py** desde aquí el controlador admin hereda la creación,edición, eliminación de entradas de blog.
 
-*modelos/ en esta carpeta se localizan los modelos globales usados en las apps
+         + **globalUser.py** desde aquí el controlador admin hereda la creación,edición, eliminación de usuarios globales( es decir usuarios que tiene acceso a todos los proyectos).
+         + **Usuarios.py** desde aquí el controlador admin hereda la creación,edición, eliminación de entradas de usuarios.
+        + **Login.py** desde aquí el controlador admin hereda el inicio y cierre de sesión del administrador del sistema.
+
+*modelos/ en esta carpeta se localizan los modelos globales usados en las apps.
 
 *DB/ en esta carpeta se almacenan los ficheros de bases de datos ZDB desde los cuales se gestiona el framework, es decir gestión de apps, plugins, sesiones de súper usuarios, etc.
 
@@ -34,6 +38,6 @@ Asenzor posee la siguiente estructura de directorios:
 
 *servers/ en esta carpeta se ubican todos los scripts de servidores a ser usados por Asenzor, ejemplo un servidor websocket el cual se conecta a los controladores websockets de la app
 
-*plugins/ en esta carpeta se ubican todos los plugins instalados en Asenzor con los cuales podras extender y/o modularizar tu desarrollo
+*plugins/ en esta carpeta se ubican todos los plugins instalados en Asenzor con los cuales podrás extender y/o modularizar tu desarrollo
 
 *Config/ en esta carpeta se ubican las configuraciones generales del framework tales como el nombre de las carpetas anteriormente descritas, la aplicación por defecto a ser mostrada, la versión del framework, etc
