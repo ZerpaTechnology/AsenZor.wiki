@@ -1,7 +1,7 @@
 Asenzor posee la siguiente estructura de directorios
 
 1. apps/ En esta carpeta es donde se colocan los sitios web
-      1.2 default/ Sitio web de ejemplo 
+1.2 default/ Sitio web de ejemplo 
 
 *modulos/ En esta carpeta se encuentran todos los modulos a usar por el framework de manera global 
   *Controlador.py Este el script desde el cual heredan todos los controladores
