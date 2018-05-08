@@ -2,7 +2,16 @@ Asenzor posee la siguiente estructura de directorios:
 
 * **apps/**   En esta carpeta es donde se colocan los sitios web
 
-   + **default/**   Sitio web de ejemplo 
+   + **default/**   Sitio web de ejemplo
+      - **user/** Carpeta para donde se define el frondend y controladores del proyecto en cuanto a usuario
+        * **controles/** Carpeta donde se definen todos los controladores de la aplicacion
+
+             + **http/** Hace referencia a los controladores que utilizan el protocolo http o https
+             
+             + **websockets** Hace referencia a los controladores que utilizan una conexion websocket para el intercambio de datos.
+
+      - **admin/** Carpeta donde se definen las configuraciones, bases de datos, modelos y fronend del administrador
+      - **app.py** script de inicializacion de la aplicacion, y hace la conexion con el framework, desde aquí se carga todo el sitio web.
 
 * **modulos/**  En esta carpeta se encuentran todos los modulos a usar por el framework de manera global 
  
@@ -29,6 +38,8 @@ Asenzor posee la siguiente estructura de directorios:
          + **globalUser.py** desde aquí el controlador admin hereda la creación,edición, eliminación de usuarios globales( es decir usuarios que tiene acceso a todos los proyectos).
          + **Usuarios.py** desde aquí el controlador admin hereda la creación,edición, eliminación de entradas de usuarios.
         + **Login.py** desde aquí el controlador admin hereda el inicio y cierre de sesión del administrador del sistema.
+       + **default.py** desde aquí el controlador por defecto de la aplicacion carga la funcionalidad de navegacion de menus y servir el contendido del la pagina web (Es decir este seria el controlador principal para el manejo del usuario)
+       + **Blog** Desde aquí hereda el controlador Blog de la aplicación desde el cual se pueden visualizar las entradas de blog.
 
 * **modelos/** en esta carpeta se localizan los modelos globales usados en las apps.
 
