@@ -10,9 +10,10 @@ Asenzor posee la siguiente estructura de directorios:
   + **Plugin.py** De este archivo heredan todos los plugins instalados en Asenzor
 
 * **Core/** en esta carpeta se encuentran los controladores globales del sistema de los cuales los controladores de las apps van a heredar
-  *error404.py Este es el lanzador principal de Asenzor, es decir todas las conexiones comienzan aqui
-  *Controladores/
-      *http/ En esta carpeta se almacena todos los controladores los cuales se usen a travez del protocolo http o https, es decir las urls
+  
+  + **error404.py** Este es el lanzador principal de Asenzor, es decir todas las conexiones comienzan aqui
+  + **Controladores/**
+      - **http/** En esta carpeta se almacena todos los controladores los cuales se usen a travez del protocolo http o https, es decir las urls
              *adminCore.py desde aquí controlador admin para el dashboard hereda
              *Paginas.py desde aqui el controlador admin hereda la creacion,edicion, eliminacion de paginas
              *Entradas.py desde aqui el controlador admin hereda la creacion,edicion, eliminacion de entradas de blog
