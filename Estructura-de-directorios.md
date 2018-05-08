@@ -25,7 +25,7 @@ Asenzor posee la siguiente estructura de directorios:
 
   + **Controladores/**
 
-      - **http/** En esta carpeta se almacena todos los controladores los cuales se usen a travez del protocolo http o https, es decir las urls.
+      - **http/** En esta carpeta se almacena todos los controladores los cuales se usen a través del protocolo http o https, es decir las urls.
 
          + **adminCore.py** desde aquí controlador admin para el dashboard hereda.
 
@@ -33,7 +33,7 @@ Asenzor posee la siguiente estructura de directorios:
 
          + **Entradas.py** desde aquí el controlador admin hereda la creación,edición, eliminación de entradas de blog.
          + **Archivos.py** desde aquí el controlador admin hereda la creación,edición, eliminación de subida de archivos (esto es util cuando se cifran los archivos y es necesario llevar un control).
-         + **Menus.py** desde aquí el controlador admin hereda la creación,edición, eliminación de menus.
+         + **Menus.py** desde aquí el controlador admin hereda la creación,edición, eliminación de menús.
 
          + **globalUser.py** desde aquí el controlador admin hereda la creación,edición, eliminación de usuarios globales( es decir usuarios que tiene acceso a todos los proyectos).
          + **Usuarios.py** desde aquí el controlador admin hereda la creación,edición, eliminación de entradas de usuarios.
