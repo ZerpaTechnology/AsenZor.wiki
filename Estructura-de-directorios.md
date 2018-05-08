@@ -23,7 +23,7 @@ Asenzor posee la siguiente estructura de directorios:
          + **Paginas.py** desde aquí el controlador admin hereda la creación,edición, eliminación de paginas.
 
          + **Entradas.py** desde aquí el controlador admin hereda la creación,edición, eliminación de entradas de blog.
-
+         + **Archivos.py** desde aquí el controlador admin hereda la creación,edición, eliminación de subida de archivos (esto es util cuando se cifran los archivos y es necesario llevar un control).
          + **Menus.py** desde aquí el controlador admin hereda la creación,edición, eliminación de menus.
 
          + **globalUser.py** desde aquí el controlador admin hereda la creación,edición, eliminación de usuarios globales( es decir usuarios que tiene acceso a todos los proyectos).
